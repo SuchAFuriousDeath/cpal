@@ -165,19 +165,19 @@
 
 // Extern crate declarations with `#[macro_use]` must unfortunately be at crate root.
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
 extern crate js_sys;
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
 extern crate wasm_bindgen;
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -193,7 +193,7 @@ pub use platform::{
 };
 pub use sample_format::{FromSample, Sample, SampleFormat, SizedSample, I24, U24};
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -392,7 +392,7 @@ pub enum BufferSize {
 }
 
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -403,7 +403,7 @@ impl wasm_bindgen::describe::WasmDescribe for BufferSize {
 }
 
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -420,7 +420,7 @@ impl wasm_bindgen::convert::IntoWasmAbi for BufferSize {
 }
 
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -442,7 +442,7 @@ impl wasm_bindgen::convert::FromWasmAbi for BufferSize {
 /// See also [`BufferSize`] for details on buffer size behavior and latency considerations.
 #[cfg_attr(
     all(
-        target_arch = "wasm32",
+        target_family = "wasm",
         target_os = "unknown",
         feature = "wasm-bindgen"
     ),

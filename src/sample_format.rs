@@ -29,7 +29,7 @@ pub use dasp_sample::I24;
 pub use dasp_sample::U24;
 pub use dasp_sample::{FromSample, Sample};
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -55,7 +55,7 @@ use wasm_bindgen::prelude::*;
 /// [`supported_input_configs`]: crate::traits::DeviceTrait::supported_input_configs
 #[cfg_attr(
     all(
-        target_arch = "wasm32",
+        target_family = "wasm",
         target_os = "unknown",
         feature = "wasm-bindgen"
     ),

@@ -25,7 +25,7 @@ pub(crate) mod alsa;
 pub(crate) mod asio;
 
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen",
     feature = "audioworklet",
@@ -75,7 +75,7 @@ pub(crate) mod pulseaudio;
 pub(crate) mod wasapi;
 
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -93,7 +93,7 @@ pub(crate) mod custom;
     target_vendor = "apple",
     target_os = "android",
     all(
-        target_arch = "wasm32",
+        target_family = "wasm",
         target_os = "unknown",
         feature = "wasm-bindgen"
     ),

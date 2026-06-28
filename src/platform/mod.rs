@@ -870,7 +870,7 @@ mod platform_impl {
 }
 
 #[cfg(all(
-    target_arch = "wasm32",
+    target_family = "wasm",
     target_os = "unknown",
     feature = "wasm-bindgen"
 ))]
@@ -941,7 +941,7 @@ mod platform_impl {
     target_vendor = "apple",
     target_os = "android",
     all(
-        target_arch = "wasm32",
+        target_family = "wasm",
         target_os = "unknown",
         feature = "wasm-bindgen"
     ),
